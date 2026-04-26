@@ -38,10 +38,6 @@ Sou um desenvolvedor Full Stack focado em criar soluções completas e escaláve
 
 ### 📊 GitHub Stats
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=HenriSG8&show_icons=true&theme=dark&include_all_commits=true&count_private=true" alt="Estatísticas de HenriSG8" />
-</p>
-
-<p align="center">
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=HenriSG8&layout=compact&theme=dark" alt="Linguagens mais usadas" />
 </p>
 
